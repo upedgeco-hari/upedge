@@ -19,7 +19,7 @@ export default function AboutPage() {
     <>
       <PageHero
         title="A pinnacle of premium construction."
-        lead="UPEDGE designs and builds homes, commercial spaces and interiors with careful planning, clear communication and workmanship that lasts."
+        lead="From concept to completion, we deliver thoughtfully designed spaces with precision, quality, and transparency."
       />
 
       {/* Story */}
@@ -42,16 +42,26 @@ export default function AboutPage() {
         </Rise>
         <div className="space-y-6 lg:col-span-6 lg:col-start-7">
           <Reveal>
-            <h2 className="display-3 text-balance">Our story</h2>
+            <h2 className="display-3 text-balance">About {site.name}</h2>
           </Reveal>
           <Reveal delay={0.08}>
             <p className="text-ink-2">
-              {site.name} was established in 2020 and works from GR Nagar, Madurai. Led by founder Hariharan, the company takes on planning, construction, interiors, design and landscaping.
+              Established in 2020 and based in GR Nagar, Madurai, {site.name} is a multidisciplinary firm offering integrated solutions in planning, construction, interior design, architecture, and landscaping.
             </p>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="text-ink-2">
-              We work as one team across design, approvals and construction, with written estimates and quality checks at every stage. Our work spans districts across Tamil Nadu, along with Bangalore and Kerala.
+              Led by founder {site.founder}, we bring every aspect of a project together under one team, from initial design and statutory approvals to execution and final delivery.
+            </p>
+          </Reveal>
+          <Reveal delay={0.24}>
+            <p className="text-ink-2">
+              Our approach is built on thoughtful planning, precision, and transparent communication. With clearly documented estimates, systematic quality checks, and attention to detail at every stage, we ensure a seamless and accountable project experience.
+            </p>
+          </Reveal>
+          <Reveal delay={0.32}>
+            <p className="text-ink-2">
+              With a growing presence across districts throughout Tamil Nadu, Bangalore, and Kerala, {site.name} is committed to delivering spaces that combine functionality, quality, and thoughtful design.
             </p>
           </Reveal>
         </div>
