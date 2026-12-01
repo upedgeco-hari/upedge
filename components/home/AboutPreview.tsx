@@ -29,7 +29,13 @@ export function AboutPreview() {
         <div className="lg:col-span-5 lg:col-start-8">
           <SectionHeader
             eyebrow="About UPEDGE"
-            title="Built on planning, precision and plain talk."
+            title={
+              <>
+                <span className="block">Plan with purpose.</span>{" "}
+                <span className="block">Execute with precision.</span>{" "}
+                <span className="block">Communicate with clarity.</span>
+              </>
+            }
             lead="UPEDGE treats every project as a long-term commitment. Design, approvals and construction sit under one team, so you deal with one accountable partner from the first sketch to the final handover."
           />
           <Reveal delay={0.24} className="cta-gap">
