@@ -10,8 +10,8 @@ export function ServicesSection() {
       <div className="container-x">
         <SectionHeader
           eyebrow="Services"
-          title="Everything a build needs, under one roof."
-          lead="Six services that cover the whole journey, from the first drawing to the final coat of paint."
+          title="Complete Building Solutions, All Under One Roof."
+          lead="Six integrated services designed to take your project from the first concept and drawing to the final finishing touches ,ensuring a seamless experience at every stage."
         />
         <Reveal delay={0.15} className="block-gap">
           <ServicesList services={services} />
