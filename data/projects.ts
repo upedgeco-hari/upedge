@@ -498,6 +498,24 @@ export const projects: Project[] = [
       { file: "corner", stage: "Corner", caption: "An angled view of both faces.", size: still, position: "50% 48%" },
     ],
   }),
+  project({
+    slug: "thirumangalam-house",
+    title: "Thirumangalam House",
+    category: "Residential",
+    kind: "built",
+    location: "Thirumangalam, Madurai",
+    summary: "A two-storey home where a brick-clad box and a timber-lined gable sit above a tiled entrance canopy and a rubble stone garden wall.",
+    story: [
+      "A clay tile canopy on slim steel posts shades the front door, and above it the upper floor splits in two: a brick box with projecting header courses on one side, a timber-lined gable over the balcony on the other.",
+      "A rubble stone wall holds the raised garden beside the drive, with greenery trailing over its edge. Teak gates and stone paving carry the same warmth down to the road.",
+    ],
+    services: ["residential-construction", "architectural-planning", "landscaping"],
+    coverFile: "dusk",
+    shots: [
+      { file: "day", stage: "Day", caption: "The front of the house from the drive after a shower.", size: [1194, 1600], position: "50% 45%" },
+      { file: "dusk", stage: "Dusk", caption: "The same house at dusk, with the porch, balcony and stone wall lit.", size: [1600, 1194], position: "50% 50%" },
+    ],
+  }),
 ];
 
 export const categories: Project["category"][] = ["Residential", "Commercial", "Interiors"];
