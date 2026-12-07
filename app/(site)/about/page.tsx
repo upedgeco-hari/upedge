@@ -72,7 +72,7 @@ export default function AboutPage() {
         <div className="grid gap-4 md:grid-cols-2">
           <Reveal className="rounded-card bg-accent p-8 text-accent-ink sm:p-12">
             <h2 className="text-sm">Vision</h2>
-            <p className="display-3 mt-10">To be the builder people trust with the most important structures of their lives.</p>
+            <p className="display-3 mt-10">To shape the future of building through excellence, integrity, and a commitment to every structure we create.</p>
           </Reveal>
           <Reveal delay={0.1} className="rounded-card bg-inverse p-8 text-on-inverse sm:p-12">
             <h2 className="text-sm text-on-inverse-muted">Mission</h2>

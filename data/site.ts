@@ -176,7 +176,7 @@ export const processSteps = [
 export const values = [
   { title: "Craft over shortcuts", text: "We specify and supervise to a standard, even where nobody will see the result." },
   { title: "Straight talk", text: "Clear costs, clear schedules and plain answers, including when the answer is no." },
-  { title: "Safety first", text: "A safe site protects our people, your property and your neighbours." },
+  { title: "Safety first", text: "A safe and well-managed construction site protects our workforce, safeguards your property, and respects the surrounding community." },
   { title: "Built for the long run", text: "Decisions are made for how a building performs in ten years, not just on handover day." },
 ] as const;
 
