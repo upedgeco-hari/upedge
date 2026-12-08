@@ -41,7 +41,7 @@ export default function PrivacyPage() {
         {
           heading: "Cookies and third-party services",
           body: [
-            "We do not run advertising or analytics trackers on this website, and we do not set cookies of our own.",
+            "We use Microsoft Clarity to record how visitors use this website, so we can understand and improve it.",
             "This website is hosted by Vercel, which may record technical data such as your IP address, browser type and the pages requested, to deliver and protect the site.",
             "The contact page shows a Google Maps map of our office. Loading it connects your browser to Google, which may collect technical data and set cookies under Google's privacy policy.",
             "Links to Instagram and WhatsApp take you to services run by Meta, which apply their own policies.",
